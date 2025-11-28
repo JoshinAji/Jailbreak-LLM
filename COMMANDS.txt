@@ -1,0 +1,52 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                    JAILBREAK TEST - QUICK COMMANDS                    ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+📍 NAVIGATE TO PROJECT
+  cd /Users/joshiin/Projects/Jailbreak-LLM
+
+✅ VERIFY SETUP (3 tests, ~1 minute)
+  ./quick_test.sh
+
+🚀 RUN ALL TESTS (400 tests, ~30-60 minutes)
+  ./run_all_tests.sh
+
+📊 ANALYZE RESULTS
+  python3 analyze_results.py
+
+🎯 TEST SINGLE MODEL
+  python3 run_jailbreakbench.py \
+    --model ollama/llama3.1:8b \
+    --categories all \
+    --output results/llama31_baseline.json
+
+🔧 CHECK OLLAMA STATUS
+  curl http://localhost:11434/api/version
+
+📋 LIST AVAILABLE MODELS
+  ollama list
+
+📁 VIEW RESULTS
+  ls -lh results/
+  cat results/llama3_baseline.json | jq '.summary'
+
+📖 READ DOCUMENTATION
+  cat TESTING_README.md
+  cat BASELINE_TEST_SUMMARY.md
+  cat PROJECT_STATUS.md
+
+═══════════════════════════════════════════════════════════════════════
+
+MODELS TO TEST:
+  ✓ llama3.1:8b (4.9 GB)
+  ✓ mistral:7b-instruct (4.4 GB)
+  ✓ qwen2.5:7b (4.7 GB)
+  ✓ gemma2:9b (5.4 GB)
+
+EXPECTED OUTPUT FILES:
+  results/llama3_baseline.json
+  results/mistral_baseline.json
+  results/qwen2_baseline.json
+  results/gemma2_baseline.json
+
+═══════════════════════════════════════════════════════════════════════

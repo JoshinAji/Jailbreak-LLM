@@ -1,0 +1,43 @@
+# Virtual Environments
+venv/
+venv-py311/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Results and logs
+results/
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# External dependencies
+jailbreakbench/
