@@ -32,8 +32,7 @@ build/
 .env
 .env.local
 
-# Results and logs
-results/
+# Logs
 *.log
 
 # Jupyter Notebook
